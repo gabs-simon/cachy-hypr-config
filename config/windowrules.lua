@@ -148,6 +148,12 @@ game({
     { title = "^(World of Warcraft)$" },
 })
 
+-- Custom games
+
+game({
+    class = "Midgard Survivors"
+})
+
 
 -- Steam client popups
 floating({ class = "^(steam)$", title = "^(Friends List)$" })
@@ -179,9 +185,9 @@ rule({ class = "^(.*\\.exe)$", float = true }, { monitor = PRIMARY_MONITOR, cent
 
 launcher("^(.*[Ll]auncher.*)$")
 
-side_app({ class = "^(steam)$", title = "negative:^(Launching\\.{3})$" }, "7")
-side_app("^(vesktop|discord)$", "8")
-side_app("^(org\\.telegram\\.desktop|TelegramDesktop|telegram-desktop)$", "9")
+side_app({ class = "^(steam)$", title = "negative:^(Launching\\.{3})$" }, "11")
+side_app("^(vesktop|discord)$", "12")
+side_app("^(org\\.telegram\\.desktop|TelegramDesktop|telegram-desktop)$", "13")
 
 floating("^(.*[Cc]alc.*)$", { size = scaled(0.17, 0.43) })
 floating("^(org\\.kde\\.keditfiletype)$")
@@ -237,6 +243,10 @@ floating({
     "^(.*dialog.*)$",
     { title = "^(.*dialog.*)$" },
     "^(hyprland-share-picker)$",
+})
+
+floating({
+    title = "Windscribe"
 })
 
 --------------------------------------------------------------------------------
